@@ -4,6 +4,8 @@
 
 # CheckJSON demo website
 
+**[Open the website](https://himanshu5trpth.github.io/checkjson-interactive/)** · [Demo](https://himanshu5trpth.github.io/checkjson-interactive/#demo) · [Results](https://himanshu5trpth.github.io/checkjson-interactive/#results) · [Install](https://himanshu5trpth.github.io/checkjson-interactive/#install)
+
 Explore how CheckJSON repairs malformed LLM tool calls before they reach an application. Replay a repair step by step, browse benchmark examples, or submit a call for live repair.
 
 - **Home** walks through installation, the Python API, and the terminal dashboard. Both `checkjson tui` and `ckjn tui` open the same interface.
@@ -20,7 +22,7 @@ From the directory containing `index.html`, run:
 python -m http.server 8770
 ```
 
-Open [the Home page](http://127.0.0.1:8770/#home), a [recorded demo](http://127.0.0.1:8770/#ex=smart-lock), or [Results](http://127.0.0.1:8770/#results). The site uses JavaScript modules and fetches data over HTTP. The static files are ready to serve without a build step.
+Then open `http://127.0.0.1:8770/` in your browser. The site uses JavaScript modules and fetches data over HTTP. The static files are ready to serve without a build step.
 
 ## Replay a trace or run a live repair
 
