@@ -1,0 +1,15 @@
+CheckJSON website data: sources and licences
+
+The files in data/bench/ hold 20,674 tool-call tasks built from these datasets. CheckJSON added
+corruptions to many calls, and removed the repeated tool descriptions from the conversation text.
+
+API-Bank      MIT            https://huggingface.co/datasets/liminghao1630/API-Bank
+              Li et al., "API-Bank", EMNLP 2023. https://aclanthology.org/2023.emnlp-main.187/
+BFCL          Apache-2.0     https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard
+              Patil et al., ICML 2025. https://proceedings.mlr.press/v267/patil25a.html
+NexusRaven    CC BY-NC 4.0   https://huggingface.co/datasets/Nexusflow/NexusRaven_API_evaluation
+              NON-COMMERCIAL USE ONLY. https://creativecommons.org/licenses/by-nc/4.0/
+ToolAlpaca    Apache-2.0     https://github.com/tangqiaoyu/ToolAlpaca
+              Tang et al. https://arxiv.org/abs/2306.05301
+
+The MIT licence of CheckJSON covers the CheckJSON code. It does not cover these datasets.
