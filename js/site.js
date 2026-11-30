@@ -1,8 +1,8 @@
-import {createPipeline} from "./pipeline.js?v=20261130e";
-import {startBench} from "./bench.js?v=20261130e";
-import {startInspector} from "./inspect.js?v=20261130e";
-import {startHow} from "./how.js?v=20261130e";
-import {startModel} from "./model.js?v=20261130e";
+import {createPipeline} from "./pipeline.js?v=20261130f";
+import {startBench} from "./bench.js?v=20261130f";
+import {startInspector} from "./inspect.js?v=20261130f";
+import {startHow} from "./how.js?v=20261130f";
+import {startModel} from "./model.js?v=20261130f";
 const q=id=>document.getElementById(id);
 const pipeline=createPipeline(q("pipeline"));
 const inspector=startInspector(q("stages"),()=>pipeline.trace());

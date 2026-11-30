@@ -47,3 +47,6 @@ dialog#how::backdrop{background:rgba(0,0,0,.6)}
 .how-scroll table{min-width:620px;font-size:.9rem}
 .how-scroll pre{font-size:.78rem;max-width:340px;max-height:140px}
 .how-scroll td:first-child{white-space:nowrap}
+/* Footer: the credit on the left, the GitHub link on the right. */
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap}
+.footer-row a{margin-left:auto}

@@ -1,5 +1,5 @@
 // Hover, focus or click a pipeline box to see what it got and what it gave.
-import { diff, snapshot } from "./pipeline.js?v=20261130e";
+import { diff, snapshot } from "./pipeline.js?v=20261130f";
 
 const pretty = value => JSON.stringify(value, null, 2);
 
